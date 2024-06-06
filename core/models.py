@@ -62,3 +62,8 @@ class Theater(models.Model):
     class Meta:
         ordering=('-id',)
 
+
+
+class Photo(models.Model):
+    company = models.CharField(max_length=100)
+    price = models.DecimalField(max_digits=10, decimal_places=2)
