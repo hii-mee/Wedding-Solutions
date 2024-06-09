@@ -37,3 +37,10 @@ class TheaterSerializer(serializers.ModelSerializer):
     class Meta:
         model = Theater
         fields = ('id', 'core', 'hall', 'image', 'casts', 'author', 'producer', 'director', 'schedule', 'screen_hour', 'first_aired_on')
+
+class PhotoSerializer(serializers.ModelSerializer):
+    name = serializers.CharField()
+
+    class Meta:
+        model = Photo
+        fields = ['__all__']
