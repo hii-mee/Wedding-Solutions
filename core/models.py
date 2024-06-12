@@ -68,3 +68,11 @@ class Photo(models.Model):
     company = models.CharField(max_length=100)
     price = models.DecimalField(max_digits=10, decimal_places=2)
     type = models.CharField(max_length=100, choices=(('Studio', 'Studio'), ('Field', 'Field')))
+
+
+
+class Venue(models.Model):
+    company = models.CharField(max_length=100)
+    price = models.DecimalField(max_digits=10, decimal_places=2)
+    address = models.CharField(max_length=100)
+    duration = models.DecimalField(max_digits=10, decimal_places=2)
