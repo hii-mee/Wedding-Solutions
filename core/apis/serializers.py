@@ -44,3 +44,14 @@ class PhotoSerializer(serializers.ModelSerializer):
     class Meta:
         model = Photo
         fields = ['id', 'name', 'price', 'type' ]
+
+
+class VenueSerializer(serializers.ModelSerializer):
+    company = serializers.CharField(max_length=100)
+    price = serializers.DecimalField(max_digits=10, decimal_places=2)
+    address = serializers.CharField(max_length=100)
+    duration = serializers.DecimalField(max_digits=10, decimal_places=2)
+
+    class Meta:
+        model = Venue
+        fields = ['__all__']
