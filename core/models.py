@@ -76,3 +76,9 @@ class Venue(models.Model):
     price = models.DecimalField(max_digits=10, decimal_places=2)
     address = models.CharField(max_length=100)
     duration = models.DecimalField(max_digits=10, decimal_places=2)
+
+
+class Cake(models.Model):
+    company = models.CharField(max_length=100)
+    price = models.DecimalField(max_digits=10, decimal_places=2)
+    layer = models.PositiveIntegerField()
