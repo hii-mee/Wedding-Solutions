@@ -55,3 +55,14 @@ class VenueSerializer(serializers.ModelSerializer):
     class Meta:
         model = Venue
         fields = ['__all__']
+
+
+
+class CakeSerializer(serializers.Model):
+    company = serializers.CharField(max_length=100)
+    price = serializers.DecimalField(max_digits=10, decimal_places=2)
+    layer = serializers.IntegerField()
+
+    class Meta:
+        model = Cake
+        fields = ['__all__']
