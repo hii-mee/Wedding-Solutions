@@ -54,7 +54,7 @@ class VenueSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Venue
-        fields = ['__all__']
+        fields = ['id', 'company', 'price', 'address', 'duration']
 
 
 
@@ -65,4 +65,4 @@ class CakeSerializer(serializers.Model):
 
     class Meta:
         model = Cake
-        fields = ['__all__']
+        fields = ['id', 'company', 'price', 'layer'] 
